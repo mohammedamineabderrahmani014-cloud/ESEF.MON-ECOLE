@@ -734,6 +734,26 @@ tbody td {
   }
 }
 
+@media (max-width: 1280px) and (min-width: 861px) {
+  .site-header {
+    gap: 16px;
+    padding-right: 5%;
+    padding-left: 5%;
+  }
+
+  .brand-name {
+    font-size: 12px;
+  }
+
+  .site-nav ul {
+    gap: 12px;
+  }
+
+  .site-nav a {
+    font-size: 11px;
+  }
+}
+
 @media (max-width: 860px) {
   html {
     scroll-padding-top: 70px;
